@@ -36,7 +36,7 @@
 		</widget>
 	</screen>
 	<!-- MENU -->
-	<screen name="Menu" title="Menu" position="0,0" size="1280,720" resolution="1280,720">
+	<screen name="Menu" title="Menu" position="0,0" size="1280,720" flags="wfNoBorder" resolution="1280,720">
 		<panel name="Clock"/>
 		<panel name="TemplateMenuSort"/>
 		<ePixmap alphaTest="blend" pixmap="my_icons/norhap_logo150x90.png" position="20,27" size="138,60"/>
