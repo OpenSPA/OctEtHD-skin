@@ -6282,7 +6282,7 @@
 	<widget name="list" itemHeight="30" position="17,97" size="833,543" scrollbarMode="showOnDemand" scrollbarForegroundColor="blue_light" scrollbarBorderColor="blue_light" font="RegularBold;17" transparent="1"/>
 	<widget name="status" position="860,627" size="413,87" font="RegularBold;17" horizontalAlignment="left" backgroundColor="OE_NewBg2" transparent="1"/>
   </screen>
-  <screen name="EditCategories" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1280,720" title="">
+  <screen name="CategoryExclusions" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1280,720" title="">
 	<panel name="StanDardScreen"/>
 	<panel name="TemplatePip"/>
 	<ePixmap alphaTest="blend" pixmap="buttons/key_exit.png" position="12,690" size="43,29"/>
